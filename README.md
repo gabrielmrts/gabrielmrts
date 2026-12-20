@@ -1,12 +1,15 @@
-senior software web engineer
+# Senior Software Web Engineer
 
-current: Nubank - working on credit strategy team - largest brazilian neobank - 100M+ users
+**Current:** Nubank — working on the credit strategy team at Brazil’s largest neobank, with 100M+ users.
 
-previous: Serasa Experian - worked on credit marketplace - largest brazilian credit bureau - 100M+ users
+**Previous:** Serasa Experian — worked on the credit marketplace at Brazil’s largest credit bureau, with 100M+ users.
 
+## Focus
 
-distributed systems · performance · infrastructure  
+Distributed systems · performance · infrastructure
 
-architecture · scalability · performance-critical systems  
+Architecture · scalability · performance-critical systems
 
-reliable · fast · scalable
+## Building
+
+Reliable · fast · scalable
