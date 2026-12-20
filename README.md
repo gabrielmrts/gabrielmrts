@@ -1,4 +1,4 @@
-# Senior Software Web Engineer
+# Senior Software Engineer
 
 **Current:** Nubank — working on the credit strategy team at Brazil’s largest neobank, with 100M+ users.
 
